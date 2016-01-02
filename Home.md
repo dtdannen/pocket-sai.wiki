@@ -1,4 +1,4 @@
-Welcome to the pocket-sai wiki! I have reached a few points of frustration trying a bunch of different approaches and this wiki is an attempt to (1) organize my thoughts and (2) make it easier for people to help me. Besides building an awesome tool, this project is a way for me to learn computer vision hands-on (I have almost no CV experience). 
+Welcome to the pocket-sai wiki! I have reached a few points of frustration trying different approaches and this wiki is an attempt to (1) organize my thoughts and (2) make it easier for people to help me. Besides building an awesome tool, this project is a way for me to learn computer vision hands-on (I have almost no CV experience). 
 
 # What I'm Building
 
