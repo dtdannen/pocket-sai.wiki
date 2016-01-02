@@ -6,6 +6,8 @@ I want to make a standing tower-like thing that holds a raspberry pi with a came
 
 If you aren't familiar with Go/Baduk/Weiqi you can read about it [here](https://en.wikipedia.org/wiki/Go_(game)), it is a wonderful and elegant two-player strategy game.
 
+Before I start using my raspberry pi, I'm working on getting it working using an external webcam connected to my laptop. 
+
 # Current Progress
 
-I have managed to find all the intersections on the board...
+I have managed to find all the intersections on the board.
